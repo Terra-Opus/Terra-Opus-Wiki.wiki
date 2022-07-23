@@ -1,3 +1,4 @@
+---
 ### [General Info](Home)
 * [Dynmap](Dynmap)
 * [Locking Blocks](Locking-Blocks)
