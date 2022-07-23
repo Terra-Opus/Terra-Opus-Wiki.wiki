@@ -1,7 +1,7 @@
 # Wiki articles
 
 ### [General Info](Home)
-* [Dynmap](Dynmap)
+* [Online maps](maps)
 * [Locking Blocks](Locking-Blocks)
 * [Player Combat](Player-Combat)
 * [Vanilla Changes](Vanilla-Changes)
