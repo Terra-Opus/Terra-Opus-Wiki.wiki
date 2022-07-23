@@ -1,4 +1,4 @@
-#Wiki articles
+# Wiki articles
 ---
 ### [General Info](Home)
 * [Dynmap](Dynmap)
