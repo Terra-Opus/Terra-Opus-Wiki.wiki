@@ -13,7 +13,7 @@ _Make sure to familiarize yourself with the [rules](https://terraopus.tk/rules)!
 ***
 
 ## Economy
-Terra Opus has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Terra-Opus/Terra-Opus-wiki/wiki/Locking-Blocks)).
+Terra Opus has a economy based on Terrals, which in essence are Diamonds. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Terra-Opus/Terra-Opus-wiki/wiki/Locking-Blocks)).
 
 ## Joining an Existing Town
 Say you want to just get started and not worry about running your own Town. Joining an existing Town is a great option and can really help you get started on Terra Opus.
@@ -25,16 +25,16 @@ In order to join an existing Town, you must ask around in the chat. A Town mayor
 ## Creating a Town
 You've decided you want to create your own town. Great! It will cost you, however.
 
-Creating a town costs 100 gold ingots which you must have in your inventory at the time of creation. To create a town, use the command `/t new <townname>`. It will deduct the 100 gold ingots from your inventory automatically as a result of creating your town.
+Creating a town costs 100 gold ingots which you must have in your inventory at the time of creation. To create a town, use the command `/t new <townname>`. It will deduct the 100 Terrals from your inventory automatically as a result of creating your town.
 
 
-_Make sure to have some extra gold, because it costs 2 gold a day to upkeep every chunk you own! Use `/t deposit <amount>` to deposit your gold into the town bank to pay for upkeep. You have a grace period of 1 day where you not put any money in the bank, so you have time to mine for that sweet sweet gold_
+_Make sure to have some extra Terrals, because it costs 2 Terrals a day to upkeep every chunk you own! Use `/t deposit <amount>` to deposit your gold into the town bank to pay for upkeep. You have a grace period of 1 day where you not put any money in the bank, so you have time to mine for that sweet sweet gold_
 
 ***
 
 ## Creating a Nation
 You've decided you want to create your own Nation. Great! It will cost you, however.
 
-Creating a nation costs 1000 gold ingots which you must have in your inventory at the time of creation. To create a nation, you must already be a mayor for an existing town; also, to use the command `/n new <nationname>`. It will deduct the 1000 gold ingots from your inventory automatically.
+Creating a nation costs 1000 Terrals which you must have in your inventory or at your town's bank at the time of creation. To create a nation, you must already be a mayor for an existing town; also, to use the command `/n new <nationname>`. It will deduct the 1000 Terrals from your inventory automatically.
 
-_Make sure to have some extra gold, because it also costs 1 gold per chunk in the nation for upkeep! Use `/n deposit <amount>` to deposit your gold into the nation bank to pay for upkeep._
+_Make sure to have some extra Terrals, because it also costs 1 Terral per chunk in the nation for upkeep! Use `/n deposit <amount>` to deposit your gold into the nation bank to pay for upkeep._
