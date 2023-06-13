@@ -4,7 +4,7 @@
 Connect to Terra Opus with `mc.terraopus.tk`. Add this as a server to your Minecraft Multiplayer list, or through Direct Connect.
 
 ## After Joining
-When you first log on to Terra Opus, you're spawned randomly anywhere in the custom made map You can locate where on the map you are by viewing the [dynmap](https://dyn.terraopus.tk) or by checking the [bluemap](https://map.terraopus.tk)
+When you first log on to Terra Opus, you're spawned randomly anywhere in the custom made map You can locate where on the map you are by viewing the [dynmap](https://dyn.terraopus.tk)
 
 Terra Opus features Towns and Nations using Towny. You're encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
 
@@ -13,7 +13,7 @@ _Make sure to familiarize yourself with the [rules](https://terraopus.tk/rules)!
 ***
 
 ## Economy
-Terra Opus has a economy based on Terrals, which in essence are Diamonds. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Terra-Opus/Terra-Opus-wiki/wiki/Locking-Blocks)).
+Terra Opus has a economy based on Terrals, which are based on diamonds, they can be physically stored both in the item and in the block. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Terra-Opus/Terra-Opus-wiki/wiki/Locking-Blocks)).
 
 ## Joining an Existing Town
 Say you want to just get started and not worry about running your own Town. Joining an existing Town is a great option and can really help you get started on Terra Opus.
