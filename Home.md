@@ -1,7 +1,7 @@
 # Getting started on Terra Opus
 
 ## Joining
-Connect to Terra Opus with `mc.terraopus.tk`. Add this as a server to your Minecraft Multiplayer list, or through Direct Connect.
+Connect to Terra Opus with `mc.terraopus.tk`. Add this as a server to your Minecraft Multiplayer list, or through Direct Connect. You can also join through bedrock with the same IP address, and the default port
 
 ## After Joining
 When you first log on to Terra Opus, you're spawned randomly anywhere in the custom made map You can locate where on the map you are by viewing the [dynmap](https://dyn.terraopus.tk)
